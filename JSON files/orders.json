@@ -1,0 +1,54 @@
+{
+  "orders": [
+    {
+      "id": 5001,
+      "customerId": 201,
+      "orderDate": "2026-11-20",
+      "items": [
+        {
+          "productId": 101,
+          "quantity": 2,
+          "unitPrice": 799
+        },
+        {
+          "productId": 104,
+          "quantity": 1,
+          "unitPrice": 499
+        }
+      ],
+      "total": 2097,
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": 5002,
+      "customerId": 202,
+      "orderDate": "2026-11-22",
+      "items": [
+        {
+          "productId": 102,
+          "quantity": 1,
+          "unitPrice": 2499
+        }
+      ],
+      "total": 2499,
+      "status": "Processing",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": 5003,
+      "customerId": 203,
+      "orderDate": "2026-11-25",
+      "items": [
+        {
+          "productId": 103,
+          "quantity": 3,
+          "unitPrice": 299
+        }
+      ],
+      "total": 897,
+      "status": "Cancelled",
+      "paymentMethod": "Cash"
+    }
+  ]
+}

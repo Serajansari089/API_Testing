@@ -1,0 +1,32 @@
+
+{
+  "Student": [
+    {
+      "id": 1,
+      "Name": "Abc",
+      "Phone number": "2121",
+      "Skills": [
+        "Manual testing",
+        "Basic java"
+      ]
+    },
+    {
+      "id": 2,
+      "Name": "XYZ",
+      "Phone number": "3131",
+      "Skills": [
+        "Web Development",
+        "HTML/CSS"
+      ]
+    },
+    {
+      "id": 3,
+      "Name": "Raju Mistri",
+      "Phone number": "1111",
+      "Skills": [
+        "Sheru bhai",
+        "Ghop ghop paisa"
+      ]
+    }
+  ]
+}

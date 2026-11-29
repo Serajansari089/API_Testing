@@ -1,0 +1,40 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "The Silent River",
+      "author": "N. Kapoor",
+      "genre": "Fiction",
+      "price": 349,
+      "publishedYear": 2021,
+      "available": true
+    },
+    {
+      "id": 2,
+      "title": "Learning Java",
+      "author": "R. Mehta",
+      "genre": "Technology",
+      "price": 599,
+      "publishedYear": 2023,
+      "available": true
+    },
+    {
+      "id": 3,
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "genre": "Science",
+      "price": 450,
+      "publishedYear": 1988,
+      "available": false
+    },
+    {
+      "id": 4,
+      "title": "Letters to a Young Poet",
+      "author": "Rainer Maria Rilke",
+      "genre": "Poetry",
+      "price": 275,
+      "publishedYear": 1929,
+      "available": true
+    }
+  ]
+}

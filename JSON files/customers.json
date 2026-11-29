@@ -1,0 +1,36 @@
+{
+  "customers": [
+    {
+      "id": 201,
+      "name": "Rohan Gupta",
+      "email": "rohan.gupta@example.com",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "registered": true
+    },
+    {
+      "id": 202,
+      "name": "Isha Singh",
+      "email": "isha.singh@example.com",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "registered": true
+    },
+    {
+      "id": 203,
+      "name": "Faizan Ahmed",
+      "email": "faizan.ahmed@example.com",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "registered": false
+    },
+    {
+      "id": 204,
+      "name": "Ananya Das",
+      "email": "ananya.das@example.com",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "registered": true
+    }
+  ]
+}

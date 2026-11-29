@@ -1,0 +1,40 @@
+{
+  "courses": [
+    {
+      "id": 301,
+      "title": "Java Programming",
+      "category": "Programming",
+      "durationWeeks": 8,
+      "fee": 3999,
+      "level": "Beginner",
+      "published": true
+    },
+    {
+      "id": 302,
+      "title": "API Testing with Postman",
+      "category": "Testing",
+      "durationWeeks": 4,
+      "fee": 1999,
+      "level": "Beginner",
+      "published": true
+    },
+    {
+      "id": 303,
+      "title": "Database Fundamentals",
+      "category": "Database",
+      "durationWeeks": 6,
+      "fee": 2999,
+      "level": "Intermediate",
+      "published": false
+    },
+    {
+      "id": 304,
+      "title": "Web Development",
+      "category": "Development",
+      "durationWeeks": 10,
+      "fee": 4999,
+      "level": "Beginner",
+      "published": true
+    }
+  ]
+}
